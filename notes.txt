@@ -1,0 +1,42 @@
+                ┌──────────────────┐
+                │ Input JSON files │
+                └────────┬─────────┘
+                         │
+                         ▼
+              ┌─────────────────────┐
+              │ Function definitions│
+              └──────────┬──────────┘
+                         │
+                         ▼
+                  ┌─────────────┐
+                  │   Prompt    │
+                  └──────┬──────┘
+                         │
+                         ▼
+                ┌─────────────────┐
+                │ Function decoder│
+                │                 │
+                │ LLM + token     │
+                │ constraints     │
+                └────────┬────────┘
+                         │
+                  function name
+                         │
+                         ▼
+                ┌─────────────────┐
+                │ Parameter       │
+                │ decoder         │
+                │                 │
+                │ JSON state      │
+                │ machine         │
+                └────────┬────────┘
+                         │
+                         ▼
+                ┌─────────────────┐
+                │ Validation      │
+                │                 │
+                │ Pydantic        │
+                └────────┬────────┘
+                         │
+                         ▼
+                   output JSON

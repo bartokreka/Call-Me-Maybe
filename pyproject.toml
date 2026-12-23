@@ -1,0 +1,26 @@
+[project]
+name = "src"
+version = "0.1.0"
+description = "Constrained decode small llm to produce valid JSON answer"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.0",
+    "llm-sdk",
+    "flake8",
+    "mypy"
+]
+
+[tool.uv.sources]
+llm-sdk = { path = "./llm_sdk" }
+
+[tool.mypy]
+exclude = [
+    "^\\.venv/",
+    "^llm_sdk/",
+    "__pycache__"
+]
+
+[[tool.mypy.overrides]]
+module = "llm_sdk"
+follow_imports = "skip"
