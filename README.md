@@ -25,7 +25,7 @@ Example:
 
 ## Instruction
 
-> **Note:** this project depends on `llm_sdk`, a small package provided by 42 that wraps the language model (`Qwen/Qwen3-0.6B` by default). It is not included in this repository, so the project does not run from a fresh clone. To run it, place the package in an `llm_sdk/` folder at the root of the project first.
+> **Note:** `llm_sdk` is a small package provided by 42 that wraps the language model (`Qwen/Qwen3-0.6B` by default). It is not my own work. The model is downloaded from Hugging Face the first time you run the project.
 
 Install the project dependencies:
 
